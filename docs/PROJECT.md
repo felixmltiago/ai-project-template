@@ -1,21 +1,16 @@
 # Projeto
 
-## Objetivo e utilizadores
-Quem vai usar o projeto e que problema resolve?
+## Objetivo
+Que resultado quero alcançar e para quem?
 
-## Primeira entrega
-- Entrada de exemplo
-- Resultado esperado
-- Critério de aceitação
-- Fora do âmbito
+## Contexto e restrições
+Que informação, recursos, prazos e limites devo considerar?
 
-## Ambiente
-- Tecnologias e versões
-- Instalação
-- Execução
-- Testes
+## Preferências
+Idioma, tom, formato e nível de detalhe.
 
-## IA, se aplicável
-- Fornecedor e modelo
-- Dados permitidos e limites de custo
-- Casos de avaliação e comportamento em caso de falha
+## Primeiro resultado
+O que deve ser entregue? Como vou confirmar que serve?
+
+## Limites de partilha
+O que pode ser guardado, enviado ou publicado? O que deve ficar local?
