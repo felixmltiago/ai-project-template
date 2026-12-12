@@ -45,3 +45,7 @@ O setup propõe a mesma estrutura em local/<repo>/ ou em AI Workspace/<repo>/ no
 - Coloca os ficheiros em _inbox/ e pede «Executa commands/inbox.md». Revê os movimentos propostos antes de os aprovar.
 
 O processamento é a pedido. O Drive exige um conector autorizado com as operações necessárias. Os dados locais ficam fora do Git e não acompanham clones ou sessões cloud. Consulta [storage.md](context/storage.md).
+
+## Automações opcionais
+
+Durante a entrevista podes escolher um [resumo diário](automations/daily.md), uma [revisão semanal](automations/weekly.md) ou um [balanço mensal](automations/monthly.md). Também podes começar sem rotinas. Os horários são exemplos. A ativação exige configurar e confirmar cada tarefa na plataforma. Consulta o [guia de automações](automations/README.md).
