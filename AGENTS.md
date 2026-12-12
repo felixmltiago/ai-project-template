@@ -1,3 +1,11 @@
+# Primeiro arranque
+
+Antes de responder ao primeiro pedido de cada sessão, verifica a linha de estado em context/project.md.
+
+- Se for `setup: pending`, segue commands/setup.md antes do fluxo normal, mesmo que o pedido seja apenas uma saudação. Aproveita o pedido inicial como contexto. Se o utilizador preferir adiar a entrevista ou estiver a editar o próprio template, respeita essa escolha e mantém o estado.
+- Se for `setup: complete`, segue a entrada comum. Só reabre a entrevista a pedido.
+- Se faltar o estado, preserva o conteúdo existente e pergunta se o utilizador quer iniciar a configuração.
+
 # Entrada comum
 
 1. Lê context/project.md e context/current.md. Se estiverem vazios, parte do pedido atual e pergunta apenas o indispensável.
@@ -18,3 +26,4 @@
 - Regista escolhas duradouras confirmadas em context/decisions.md com data e motivo. Quando mudares uma decisão, indica qual substitui.
 - Guarda em context/patterns.md apenas práticas repetidas e verificadas. Não transformes uma preferência ocasional numa regra geral.
 - Evita alterações à memória em perguntas pontuais. Não guardes informação sensível no contexto partilhado.
+

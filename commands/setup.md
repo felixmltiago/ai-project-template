@@ -1,0 +1,9 @@
+# Definir o primeiro âmbito
+
+1. Lê context/project.md, context/current.md e context/decisions.md. Se o estado já for complete, só reabre o âmbito com pedido explícito. Preserva informação confirmada.
+2. Usa a skill local skills/grill-me/SKILL.md. Ela delega em skills/grilling/SKILL.md. Lê ambos os ficheiros diretamente e segue o método de grilling mesmo quando não existir uma ferramenta Skill ou instalação global. Se não houver delegação disponível ou autorizada, verifica os factos diretamente com os meios permitidos.
+3. Conduz a entrevista na língua do utilizador. Começa pelo problema, destinatário e resultado desejado, aproveitando as respostas já dadas. Em cada ronda, numera apenas as perguntas cujas dependências estejam resolvidas, recomenda uma resposta que se possa aceitar com “sim” e espera. Não inventes necessidades.
+4. Explora o que entra e fica de fora da primeira entrega, limites de privacidade, restrições, critérios observáveis de sucesso e primeira ação. Discute agentes, comandos e procedimentos adicionais só se ajudarem uma tarefa concreta.
+5. Quando não houver decisões pendentes, apresenta uma síntese do âmbito e pergunta explicitamente se podes gravá-la. Uma resposta a uma ronda anterior não aprova a síntese. Até à confirmação, mantém tudo na conversa e não alteres ficheiros nem implementes o projeto.
+6. Após confirmação, grava o objetivo, destinatário, entrega, exclusões, limites e critérios em context/project.md, as decisões duradouras em context/decisions.md e a próxima ação em context/current.md. Preserva o histórico e omite detalhes privados. Verifica as alterações antes de substituir a linha de estado por `setup: complete` em context/project.md. Se houver erro, explica o que falta e mantém o estado pendente no primeiro arranque.
+7. Indica o que foi guardado e recupera o pedido original. Não publiques nem faças commit automaticamente.

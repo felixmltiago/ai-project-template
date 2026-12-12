@@ -2,15 +2,16 @@
 
 Um segundo cérebro em Markdown para trabalhar com Codex e Claude Code. A memória acompanha o projeto quando mudas de assistente.
 
-## Começar
+## Primeiro arranque
 
-1. Seleciona **Use this template → Create a new repository** e confirma a visibilidade.
-2. Abre a raiz da cópia no assistente e experimenta o pedido abaixo.
+1. Usa **Use this template → Create a new repository** e clona a cópia.
+2. Abre a raiz no Codex ou no Claude Code. Se o Claude pedir para importar AGENTS.md, revê e aceita a importação.
+3. Envia o primeiro pedido, por exemplo «Quero organizar um projeto novo». O assistente segue [setup.md](commands/setup.md) e conduz a entrevista [grill-me](skills/grill-me/SKILL.md) por rondas. Se o assistente não carregar as instruções, pede «Lê AGENTS.md e executa commands/setup.md».
+4. Confirma o resumo para guardar o âmbito e a próxima ação. Sem confirmação, a entrevista não grava respostas. Se interromperes, retoma na mesma conversa.
 
-> Executa commands/start.md. Quero obter [resultado] até [data]. Ajuda-me a definir como verificar se ficou pronto.
+A entrevista é iniciada pelo assistente. Clonar não executa scripts. As [skills incluídas](skills/SOURCE.md) dispensam instalação global. O estado em context/project.md é do projeto. Se partilhares a configuração concluída num commit, os próximos clones retomam o trabalho. Para rever o âmbito, pede explicitamente «Reabre commands/setup.md».
 
-3. Para rever um resultado, pede «Executa commands/review.md sobre [ficheiro]».
-4. Antes de mudar de assistente, pede «Executa commands/close.md». Guarda e sincroniza as alterações se mudares de máquina. Retoma com «Executa commands/start.md».
+Para rever uma entrega, pede «Executa commands/review.md sobre [ficheiro]». Antes de mudar de assistente, usa commands/close.md e sincroniza as alterações necessárias. Retoma com commands/start.md.
 
 ## O que fica em memória
 
@@ -34,3 +35,4 @@ Os comandos são pedidos em linguagem natural que apontam para ficheiros. Os pap
 ## Privacidade
 
 Cria local/ para dados privados, work/ para rascunhos e outputs/ para entregáveis locais quando precisares. O Git ignora estas pastas por defeito. Isso não impede a leitura por ferramentas locais. Revê o que partilhas e versionas. O ficheiro .env.example é opcional para projetos que usem APIs.
+

@@ -1,3 +1,3 @@
 # Iniciar ou retomar
 
-Segue AGENTS.md e adota o papel de agents/planner.md. Se o projeto for novo, propõe um resumo para context/project.md com os dados confirmados. Caso contrário, verifica o estado contra os materiais existentes. Indica o objetivo, o que já está feito e o próximo passo. Não inventes requisitos.
+Segue a verificação de estado em AGENTS.md. Se a configuração estiver pendente, executa commands/setup.md e aguarda as respostas. Com a configuração concluída, adota agents/planner.md, verifica o estado contra os materiais existentes e indica o objetivo, o progresso e o próximo passo.

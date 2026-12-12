@@ -1,3 +1,7 @@
+---
+setup: pending
+---
+
 # Projeto
 
 ## Objetivo
@@ -14,3 +18,4 @@ O que deve ser entregue? Como vou confirmar que serve?
 
 ## Limites de partilha
 O que pode ser guardado, enviado ou publicado? O que deve ficar local?
+
