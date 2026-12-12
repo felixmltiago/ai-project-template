@@ -23,11 +23,18 @@ Antes de responder ao primeiro pedido de cada sessão, verifica a linha de estad
 # Memória
 
 - Ao pausar trabalho com progresso relevante, substitui o estado obsoleto em context/current.md. Evita transcrições.
-- Regista escolhas duradouras confirmadas em context/decisions.md com data e motivo. Quando mudares uma decisão, indica qual substitui.
-- Guarda em context/patterns.md apenas práticas repetidas e verificadas. Não transformes uma preferência ocasional numa regra geral.
+- Após aprovação da proposta, regista escolhas duradouras confirmadas em context/decisions.md com data e motivo. Quando mudares uma decisão, indica qual substitui.
+- Após aprovação, guarda em context/patterns.md apenas práticas repetidas e verificadas. Não transformes uma preferência ocasional numa regra geral.
 - Evita alterações à memória em perguntas pontuais. Não guardes informação sensível no contexto partilhado.
 
 
 # Dados do projeto
 
 Para dados pessoais, segue context/storage.md. A pasta _inbox/ é processada a pedido por commands/inbox.md. Um pedido explícito para retomar commands/storage.md não exige repetir a entrevista. Usa outputs/ dentro da raiz configurada para resultados privados.
+
+# Comandos de memória e configuração
+
+- Para sync-memory pull, sync-memory push ou sync-memory review, lê skills/sync-memory/SKILL.md e executa o modo indicado. Sem modo, usa pull.
+- Para bootstrap-project, segue skills/bootstrap-project/SKILL.md.
+- A versão confirmada no GitHub é a referência comum. Alterações locais ainda não publicadas devem ser preservadas. Em sessões com progresso, atualiza automaticamente apenas context/current.md localmente. Antes de alterar a memória permanente, mostra a proposta e obtém aprovação. A revisão semanal é apenas de leitura.
+

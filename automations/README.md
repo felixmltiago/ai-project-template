@@ -18,3 +18,4 @@ Estes ficheiros são modelos de instruções. O agendamento é feito na platafor
 - [Mensal](monthly.md) para avaliar tendências e decisões.
 
 Por defeito, devolve o resumo ao próprio utilizador na plataforma. Não envies mensagens externas nem alteres as fontes. Para mudar o horário ou desativar uma tarefa existente, atualiza o agendamento na plataforma. Editar o Markdown por si só não muda uma tarefa já criada.
+- [Revisão semanal da memória](memory-review.md) para detetar divergências sem fazer alterações. É independente do relatório semanal de progresso.

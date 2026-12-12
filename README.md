@@ -49,3 +49,18 @@ O processamento é a pedido. O Drive exige um conector autorizado com as operaç
 ## Automações opcionais
 
 Durante a entrevista podes escolher um [resumo diário](automations/daily.md), uma [revisão semanal](automations/weekly.md) ou um [balanço mensal](automations/monthly.md). Também podes começar sem rotinas. Os horários são exemplos. A ativação exige configurar e confirmar cada tarefa na plataforma. Consulta o [guia de automações](automations/README.md).
+
+## Usar o mesmo projeto em vários assistentes
+
+Durante o primeiro arranque escolhe ChatGPT Projects, Claude Projects, ambos ou nenhum. Podes repetir [bootstrap-project](skills/bootstrap-project/SKILL.md) mais tarde. A skill prepara as instruções das plataformas escolhidas, project-summary.md e setup-guide.md em bootstrap/ ou como anexos. A pasta é ignorada pelo Git. Cria o Project na plataforma, coloca as instruções e anexa o resumo. A ligação ao GitHub depende dos acessos de cada sessão.
+
+| Pedido | Resultado esperado |
+| --- | --- |
+| [sync-memory pull](skills/sync-memory/SKILL.md) | Consultar a memória mais recente disponível e identificar a sua origem |
+| sync-memory push | Publicar progresso verificado e alterações aprovadas ou devolver uma proposta se faltar acesso |
+| sync-memory review | Detetar conflitos e notas obsoletas sem editar |
+| bootstrap-project | Gerar ou atualizar os materiais para as plataformas escolhidas |
+
+O estado atual pode ser preparado automaticamente ao fechar a sessão. A memória permanente exige aprovação, incluindo [preferências](context/preferences.md), [aprendizagens](context/learnings.md) e [questões em aberto](context/open-questions.md). Antes de mudar de assistente, pede sync-memory push e verifica se o commit foi confirmado. Na nova sessão, pede sync-memory pull. Se receberes memory-update.md, entrega-o ao assistente com acesso ao repositório para comparar e rever antes de aplicar.
+
+A [revisão semanal da memória](automations/memory-review.md) é opcional. Estes pedidos são instruções em linguagem natural para o assistente. Não há sincronização em segundo plano nem instalação automática de comandos nativos.
