@@ -27,3 +27,7 @@ Antes de responder ao primeiro pedido de cada sessão, verifica a linha de estad
 - Guarda em context/patterns.md apenas práticas repetidas e verificadas. Não transformes uma preferência ocasional numa regra geral.
 - Evita alterações à memória em perguntas pontuais. Não guardes informação sensível no contexto partilhado.
 
+
+# Dados do projeto
+
+Para dados pessoais, segue context/storage.md. A pasta _inbox/ é processada a pedido por commands/inbox.md. Um pedido explícito para retomar commands/storage.md não exige repetir a entrevista. Usa outputs/ dentro da raiz configurada para resultados privados.

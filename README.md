@@ -36,3 +36,12 @@ Os comandos são pedidos em linguagem natural que apontam para ficheiros. Os pap
 
 Cria local/ para dados privados, work/ para rascunhos e outputs/ para entregáveis locais quando precisares. O Git ignora estas pastas por defeito. Isso não impede a leitura por ferramentas locais. Revê o que partilhas e versionas. O ficheiro .env.example é opcional para projetos que usem APIs.
 
+
+## Armazenamento e entrada de ficheiros
+
+O setup propõe a mesma estrutura em local/<repo>/ ou em AI Workspace/<repo>/ no Google Drive. Cada projeto tem a sua própria _inbox/, documents/, photos/, data/ e outputs/. O nome vem do repositório criado a partir do template.
+
+- Para preparar ou voltar a verificar o destino, pede «Executa commands/storage.md».
+- Coloca os ficheiros em _inbox/ e pede «Executa commands/inbox.md». Revê os movimentos propostos antes de os aprovar.
+
+O processamento é a pedido. O Drive exige um conector autorizado com as operações necessárias. Os dados locais ficam fora do Git e não acompanham clones ou sessões cloud. Consulta [storage.md](context/storage.md).
